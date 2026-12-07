@@ -1,0 +1,22 @@
+
+body.landing-review .blog-post-container{padding-top:56px;padding-bottom:56px}
+body.landing-review .blog-post-body{text-align:center}
+body.landing-review .blog-post-body h2{text-align:center}
+body.landing-review .section-title,body.landing-review .section-desc{text-align:center}
+body.landing-review .section-title::after{margin-left:auto;margin-right:auto}
+body.landing-review .section-tag{display:block;text-align:center}
+body.landing-review .contact-info .section-tag{text-align:left}
+body.landing-review .landing-related{max-width:820px;margin:28px auto 0;line-height:1.8}
+body.landing-review .landing-related a{color:#8a6d1f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+body.landing-review .reviews-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:900px;margin:34px auto 0}
+body.landing-review .review-card{background:#fff;border:1px solid rgba(212,175,55,.35);border-radius:12px;padding:26px 24px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+body.landing-review .review-initial{width:54px;height:54px;border-radius:50%;background:#171717;color:#d4af37;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;margin:0 auto 14px}
+body.landing-review .review-stars{color:#d4af37;letter-spacing:3px;font-size:20px;margin-bottom:12px}
+body.landing-review .review-card p{line-height:1.7;margin:0 0 14px}
+body.landing-review .review-name{font-weight:700}
+body.landing-review .review-source{font-size:.92rem;color:#666;margin-top:4px}
+body.landing-review .hero-simple-content{width:100%;max-width:800px;box-sizing:border-box}
+body.landing-review .hero-simple-content p{max-width:100%;overflow-wrap:break-word}
+body.landing-review .card{text-align:center}
+body.landing-review .reviews-link{display:inline-block;margin-top:26px;color:#8a6d1f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:768px){body.landing-review .hero-simple-content h1{font-size:clamp(32px,9.3vw,40px)}body.landing-review .reviews-grid{grid-template-columns:1fr}body.landing-review .blog-post-container{padding-top:38px;padding-bottom:38px}}
