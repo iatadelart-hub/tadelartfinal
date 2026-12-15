@@ -131,10 +131,32 @@
           <span class="blog-project-cta-tag">Sigue explorando</span>
           <h2>¿Te imaginas tu proyecto así?</h2>
           <p>Si la iluminación forma parte de un proyecto más amplio, empieza por aquí:</p>
-          <div class="blog-project-cta-links">
-          <a href="/reformas-integrales-madrid"><span>Reformas Integrales en Madrid</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
-          <a href="/reformas-cocina-pozuelo-de-alarcon"><span>Reforma de Cocina en Pozuelo de Alarcón</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
-          <a href="/reformas-bano-navalcarnero"><span>Reforma de Baño en Navalcarnero</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+          <div class="blog-project-cta-pager" data-cta-pager>
+          <div class="blog-project-cta-links blog-project-cta-page is-active" data-cta-page="1">
+            <a href="/reformas-integrales-navalcarnero"><span>Reformas Integrales en Navalcarnero</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-arroyomolinos"><span>Reformas Integrales en Arroyomolinos</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-fuenlabrada"><span>Reformas Integrales en Fuenlabrada</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+          </div>
+          <div class="blog-project-cta-links blog-project-cta-page" data-cta-page="2" hidden>
+            <a href="/reformas-integrales-alcorcon"><span>Reformas Integrales en Alcorcón</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-mostoles"><span>Reformas Integrales en Móstoles</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-leganes"><span>Reformas Integrales en Leganés</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+          </div>
+          <div class="blog-project-cta-links blog-project-cta-page" data-cta-page="3" hidden>
+            <a href="/reformas-integrales-madrid"><span>Reformas Integrales en Madrid</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-pozuelo-de-alarcon"><span>Reformas Integrales en Pozuelo de Alarcón</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+            <a href="/reformas-integrales-villaviciosa-de-odon"><span>Reformas Integrales en Villaviciosa de Odón</span><span class="blog-project-cta-arrow" aria-hidden="true">&#8594;</span></a>
+          </div>
+            <div class="blog-project-cta-controls" data-cta-controls hidden>
+              <button type="button" class="blog-project-cta-prev" data-cta-prev aria-label="Ver las zonas anteriores" disabled>&#8592;</button>
+              <div class="blog-project-cta-nums" role="group" aria-label="Grupos de zonas">
+            <button type="button" class="blog-project-cta-num is-active" data-cta-goto="1" aria-label="Ver el grupo 1 de zonas" aria-current="true">1</button>
+            <button type="button" class="blog-project-cta-num" data-cta-goto="2" aria-label="Ver el grupo 2 de zonas">2</button>
+            <button type="button" class="blog-project-cta-num" data-cta-goto="3" aria-label="Ver el grupo 3 de zonas">3</button>
+              </div>
+              <button type="button" class="blog-project-cta-more" data-cta-more aria-label="Ver más zonas">Ver más <span aria-hidden="true">&#8594;</span></button>
+            </div>
+            <span class="blog-project-cta-status" data-cta-status aria-live="polite"></span>
           </div>
         </div>
       </aside>
@@ -294,4 +316,5 @@
 
   <!-- SCRIPTS -->
   <script src="js/script.js"></script>
+  <script src="js/blog-project-cta.js" defer></script>
 </body></html>
