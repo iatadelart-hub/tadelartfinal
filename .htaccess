@@ -5,6 +5,16 @@
 
 RewriteEngine On
 
+# 0) CANÓNICA: www -> sin www (301 permanente)
+RewriteCond %{HTTP_HOST} ^www\.tadelart\.com$ [NC]
+RewriteRule ^(.*)$ https://tadelart.com/$1 [R=301,L]
+
+# 0b) Resto de WordPress: /feed -> /blog (301). /wp-admin/* se deja 404.
+RewriteRule ^feed/?$ /blog [R=301,L]
+
+# 0c) Variante antigua de Navalcarnero -> página actual (301)
+RewriteRule ^reformas-de-banos-en-navalcarnero/?$ /reformas-bano-navalcarnero [R=301,L]
+
 # 1) REDIRECCIÓN 301 PERMANENTE: quitar ".html" de la URL
 #    /nosotros.html -> /nosotros
 RewriteCond %{THE_REQUEST} \s/+([^.?]+)\.html[\s?] [NC]
