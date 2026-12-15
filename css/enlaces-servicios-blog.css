@@ -71,3 +71,31 @@
 @media(max-width:380px){
  .coverage-city-name{white-space:normal}
 }
+
+/* V3 (15-12): tarjeta blog con 3 grupos de 3 enlaces de zona, «Ver más»,
+   flecha anterior y numeros 1-2-3, fundido al cambiar. Los 9 enlaces
+   estan en el HTML; el JS solo cambia el grupo visible. Sin JS se ve el
+   primer grupo y los controles quedan ocultos. */
+.blog-project-cta-page{transition:opacity .19s ease,transform .19s ease}
+.blog-project-cta-page.is-leaving{opacity:0;transform:translateY(6px)}
+.blog-project-cta-page.is-entering{opacity:0;transform:translateY(6px)}
+.blog-project-cta-controls{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px}
+.blog-project-cta-controls[hidden]{display:none}
+.blog-project-cta-prev{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:1px solid rgba(212,175,55,.5);background:transparent;color:var(--gold);font-size:18px;line-height:1;cursor:pointer;transition:background .25s ease,color .25s ease,opacity .25s ease}
+.blog-project-cta-prev:hover:not(:disabled),.blog-project-cta-prev:focus-visible{background:var(--gold);color:#0a0a0a}
+.blog-project-cta-prev:disabled{opacity:.28;cursor:default}
+.blog-project-cta-nums{display:flex;align-items:center;gap:8px}
+.blog-project-cta-num{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:transparent;color:rgba(255,255,255,.72);font-family:var(--font-subtitle);font-size:14px;font-weight:600;cursor:pointer;transition:background .25s ease,color .25s ease,border-color .25s ease}
+.blog-project-cta-num:hover,.blog-project-cta-num:focus-visible{border-color:var(--gold);color:var(--gold)}
+.blog-project-cta-num.is-active{background:var(--gold);border-color:var(--gold);color:#0a0a0a}
+.blog-project-cta-more{flex:0 0 auto;padding:11px 20px;border-radius:8px;border:1px solid var(--gold);background:var(--gold);color:#0a0a0a;font-family:var(--font-subtitle);font-size:14px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;cursor:pointer;transition:background .25s ease,color .25s ease}
+.blog-project-cta-more:hover,.blog-project-cta-more:focus-visible{background:transparent;color:var(--gold)}
+.blog-project-cta-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:700px){
+ .blog-project-cta-controls{gap:10px}
+ .blog-project-cta-more{padding:11px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .blog-project-cta-page{transition:none}
+}
+.blog-project-cta-page[hidden]{display:none}
