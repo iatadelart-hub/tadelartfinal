@@ -297,7 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
       content.appendChild(title);
       
       const desc = document.createElement('p');
-      desc.innerText = 'Tu Guía de Precios de Reformas 2026 en Madrid está lista para descargar.';
+      desc.innerText = 'Tu Guía de Precios de Reformas 2027 en Madrid está lista para descargar.';
       desc.style.color = '#ddd';
       desc.style.fontSize = '15px';
       desc.style.marginBottom = '25px';
@@ -307,8 +307,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const btn = document.createElement('a');
       btn.className = 'custom-modal-btn';
       btn.innerText = 'Descargar PDF';
-      btn.href = 'Guia-de-Precios-2026-Madrid.pdf';
-      btn.download = 'Guia-de-Precios-2026-Madrid.pdf';
+      btn.href = 'Guia-de-Precios-2027-Madrid.pdf';
+      btn.download = 'Guia-de-Precios-2027-Madrid.pdf';
       btn.style.background = 'var(--gold)';
       btn.style.color = '#0a0a0a';
       btn.style.fontWeight = 'bold';
@@ -324,8 +324,8 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.onclick = () => {
         // Direct download trigger
         const a = document.createElement('a');
-        a.href = 'Guia-de-Precios-2026-Madrid.pdf';
-        a.download = 'Guia-de-Precios-2026-Madrid.pdf';
+        a.href = 'Guia-de-Precios-2027-Madrid.pdf';
+        a.download = 'Guia-de-Precios-2027-Madrid.pdf';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
